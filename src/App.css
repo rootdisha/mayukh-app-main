@@ -1,0 +1,15 @@
+
+
+
+@font-face{
+    font-family: "poppins";
+    src: url("../public/Fonts/NataSans-Medium.ttf");
+}
+@font-face{
+    font-family: "heading";
+    src: url("../public/Fonts/Mortend\ Bold.ttf");
+}
+@font-face{
+    font-family: "new";
+    src: url("../public/Fonts/Brand.ttf");
+}
